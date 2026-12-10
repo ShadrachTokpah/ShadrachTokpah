@@ -26,7 +26,7 @@ Currently learning
 
 Portfolio
 
-👉 See my project case studies
+👉 See my [project case studies](https://github.com/ShadrachTokpah/ShadrachTokpah/blob/main/PORTFOLIO.md)
 
 Contact
 
