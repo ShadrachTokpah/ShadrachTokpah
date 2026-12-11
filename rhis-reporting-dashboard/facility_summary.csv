@@ -1,0 +1,21 @@
+facility,expected_reports,reports_submitted,reports_on_time,periods_covered,completeness_pct,timeliness_pct,flagged_low_completeness
+Ganta United Methodist Hospital,7,2,2,7,28.6,100.0,True
+Tubmanburg Health Center,7,4,4,7,57.1,100.0,True
+Votor Clinic,7,5,4,7,71.4,80.0,True
+Gbarnga Government Hospital,7,5,4,7,71.4,80.0,True
+JFK Memorial Hospital,7,6,5,7,85.7,83.3,False
+Voinjama Health Center,7,6,4,7,85.7,66.7,False
+Fishtown Clinic,7,6,6,7,85.7,100.0,False
+Dagweh Town Clinic,7,6,5,7,85.7,83.3,False
+Zwedru Government Hospital,7,6,6,7,85.7,100.0,False
+Bensonville Clinic,7,7,6,7,100.0,85.7,False
+Harper Hospital,7,7,7,7,100.0,100.0,False
+Kakata Clinic,7,7,5,7,100.0,71.4,False
+Dr Barcolleh Health Center,7,7,7,7,100.0,100.0,False
+Buchanan Government Hospital,7,7,6,7,100.0,85.7,False
+C.B. Dunbar Maternity Hospital,7,7,5,7,100.0,71.4,False
+Beh Town Clinic,7,7,6,7,100.0,85.7,False
+Tappita Clinic,7,7,6,7,100.0,85.7,False
+Sanniquellie Government Hospital,7,7,7,7,100.0,100.0,False
+Redemption Hospital,7,7,7,7,100.0,100.0,False
+Pleebo Health Center,7,7,6,7,100.0,85.7,False
