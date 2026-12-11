@@ -1,0 +1,19 @@
+{
+  "facility_count": 533,
+  "facility_types": {
+    "Clinic": 457,
+    "Health Center": 45,
+    "Hospital": 31
+  },
+  "grid_spacing_km": 2.0,
+  "grid_points": 32764,
+  "coverage_pct": {
+    "well_served": 19.9,
+    "moderate": 49.1,
+    "underserved": 30.9
+  },
+  "mean_distance_km": 12.7,
+  "max_distance_km": 63.6,
+  "excluded_outside_area": 26030,
+  "top_underserved_count": 30
+}
