@@ -18,6 +18,8 @@ Results
 80% reduction in data entry anomalies
 87% increase in timely reporting compliance
 USAID and PEPFAR quarterly reports delivered on schedule
+
+
 2. Designing a MEL database for a community health project
 
 Organisation: YWCA / Ministry of Health SEED Project · Monrovia · March–July 2019 Role: Data Analyst Tools: Excel, Power BI, Tableau, DHIS2 data standards
@@ -36,6 +38,8 @@ Results
 80% improvement in field reporting accuracy
 Shorter reporting delays
 Statistical sections of quarterly and annual donor and government reports delivered
+
+
 3. Moving core business systems to the cloud
 
 Organisation: Stewart Corporation / UPS Liberia · Monrovia · 2020–2021 Role: Chief Technology Officer Tools: AWS, Azure, zero-trust security architecture
@@ -49,9 +53,11 @@ Worked with product and business development leaders to launch customer-facing d
 Results
 
 5% improvement in transaction processing efficiency and system uptime
-4. ### Liberia Health Facility Access — Coverage Gap Analysis
 
-A geographic access analysis built on the real, 533-facility LISGIS national health facility dataset. For every point in the country, it computes the straight-line distance to the nearest clinic, hospital, or health center (using a KD-tree over 30,000+ grid points, solved in under a second), then flags where coverage is weakest and ranks the best candidate sites for new facilities — the kind of input a Ministry of Health or NGO planning team uses before deciding where to invest.
+
+4. Liberia Health Facility Access — Coverage Gap Analysis
+
+A geographic access analysis built on the real, 533-facility LISGIS national health facility dataset. For every point in the country, it computes the straight-line distance to the nearest clinic, hospital, or health center (using a KD-tree over 30,000+ grid points, solved in under a second), then flags where coverage is weakest and ranks the best candidate sites for new facilities  the kind of input a Ministry of Health or NGO planning team uses before deciding where to invest.
 
 What makes it solid, not just a pretty map:
 
@@ -59,10 +65,10 @@ Runs on real national facility data, not invented sample points
 Excludes ocean/far-border grid points instead of wrongly scoring them as "underserved land" (no country-boundary file was available, so the service area is approximated from a buffered hull of the facility footprint itself)
 14 passing unit tests covering distance math, nearest-facility lookup, and the area mask
 A hand-written, dependency-free shapefile reader (no geopandas available in this environment), built directly from the public ESRI shapefile spec
-README documents real limitations plainly: straight-line vs. real travel distance, no population weighting yet, approximate land boundary — and what a production version would add
+README documents real limitations plainly: straight-line vs. real travel distance, no population weighting yet, approximate land boundary and what a production version would add
 View the project →
 
-5. ### DHIS2 API Data Pipeline
+5. DHIS2 API Data Pipeline
 
 A production-style client for pulling and validating organisation unit data from a DHIS2 instance via its Web API: retry logic with exponential backoff, environment-variable credentials (no hardcoded secrets), a reusable pager for any DHIS2 endpoint, and a data-quality module that flags duplicate IDs, orphaned units, and incomplete records. Verified with 6 passing unit tests that need no live network connection.
 
