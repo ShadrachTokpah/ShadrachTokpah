@@ -67,9 +67,27 @@ The project needed a reliable way to track indicators across target communities 
 
 ---
 
-## Coming soon
-- A QGIS map of health facility coverage in Liberia using public data
-- Python scripts that pull and clean data through the DHIS2 Web API
+## 4. DHIS2 Web API data pull and cleaning demo
+
+**Tools:** Python, pandas, requests
+
+I wrote a script that authenticates to a DHIS2 instance, pages through the Web API to pull organisation unit data, cleans it with pandas, and prints a summary by level (national, county, district, facility). It's built against DHIS2's own public Play demo server, so anyone can run it.
+
+This is the data-pulling half of the DHIS2 skill I already use inside the platform: instead of exporting reports by hand, the data comes out programmatically, ready for custom analysis DHIS2's built-in tools don't do.
+
+📂 [View the code](dhis2-api-demo/)
+
+---
+
+## 5. Liberia health facility coverage map (demo)
+
+**Tools:** Python, pandas, matplotlib
+
+A scripted map of sample health facility coverage across Liberia's counties: dot size shows the number of facilities, colour shows a coverage percentage. **The figures are invented sample data for demonstration**, not real Ministry of Health or DHIS2 numbers.
+
+This stands in for a full QGIS workflow while I train on QGIS. The plan: once I have the real county boundary files and facility data, rebuild this as a proper choropleth map in QGIS.
+
+📂 [View the code](liberia-facility-map/)
 
 ## Contact
 📧 stokpah506@gmail.com · 📞 +231 889 784 398 · [GitHub profile](https://github.com/ShadrachTokpah)
