@@ -67,27 +67,49 @@ The project needed a reliable way to track indicators across target communities 
 
 ---
 
-## 4. DHIS2 Web API data pull and cleaning demo
 
-**Tools:** Python, pandas, requests
 
-I wrote a script that authenticates to a DHIS2 instance, pages through the Web API to pull organisation unit data, cleans it with pandas, and prints a summary by level (national, county, district, facility). It's built against DHIS2's own public Play demo server, so anyone can run it.
 
-This is the data-pulling half of the DHIS2 skill I already use inside the platform: instead of exporting reports by hand, the data comes out programmatically, ready for custom analysis DHIS2's built-in tools don't do.
+## 4. ### Liberia Health Facility Access — Coverage Gap Analysis
 
-📂 [View the code](dhis2-api-demo/)
+A geographic access analysis built on the real, 533-facility LISGIS national
+health facility dataset. For every point in the country, it computes the
+straight-line distance to the nearest clinic, hospital, or health center
+(using a KD-tree over 30,000+ grid points, solved in under a second), then
+flags where coverage is weakest and ranks the best candidate sites for new
+facilities — the kind of input a Ministry of Health or NGO planning team
+uses before deciding where to invest.
+
+**What makes it solid, not just a pretty map:**
+- Runs on real national facility data, not invented sample points
+- Excludes ocean/far-border grid points instead of wrongly scoring them as
+  "underserved land" (no country-boundary file was available, so the
+  service area is approximated from a buffered hull of the facility
+  footprint itself)
+- 14 passing unit tests covering distance math, nearest-facility lookup,
+  and the area mask
+- A hand-written, dependency-free shapefile reader (no `geopandas`
+  available in this environment), built directly from the public ESRI
+  shapefile spec
+- README documents real limitations plainly: straight-line vs. real travel
+  distance, no population weighting yet, approximate land boundary — and
+  what a production version would add
+
+[View the project →](https://github.com/ShadrachTokpah/ShadrachTokpah/tree/main/liberia-health-access)
 
 ---
 
-## 5. Liberia health facility coverage map (demo)
+## 5. ### DHIS2 API Data Pipeline
 
-**Tools:** Python, pandas, matplotlib
+A production-style client for pulling and validating organisation unit
+data from a DHIS2 instance via its Web API: retry logic with exponential
+backoff, environment-variable credentials (no hardcoded secrets), a
+reusable pager for any DHIS2 endpoint, and a data-quality module that
+flags duplicate IDs, orphaned units, and incomplete records. Verified with
+6 passing unit tests that need no live network connection.
 
-A scripted map of sample health facility coverage across Liberia's counties: dot size shows the number of facilities, colour shows a coverage percentage. **The figures are invented sample data for demonstration**, not real Ministry of Health or DHIS2 numbers.
+[View the project →](https://github.com/ShadrachTokpah/ShadrachTokpah/tree/main/dhis2-api-demo)
 
-This stands in for a full QGIS workflow while I train on QGIS. The plan: once I have the real county boundary files and facility data, rebuild this as a proper choropleth map in QGIS.
-
-📂 [View the code](liberia-facility-map/)
 
 ## Contact
 📧 stokpah506@gmail.com · 📞 +231 889 784 398 · [GitHub profile](https://github.com/ShadrachTokpah)
