@@ -82,5 +82,11 @@ A production-style client for pulling and validating organisation unit data from
 
 ---
 
+## Liberia Facility Map
+
+Interactive map of health facilities in Liberia, built from the LISGIS national facility dataset.
+
+[View the project →](./liberia-facility-map)
+
 ## Contact
 📧 stokpah506@gmail.com · 📞 +231 889 784 398 · GitHub profile
