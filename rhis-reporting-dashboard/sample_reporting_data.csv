@@ -1,0 +1,141 @@
+facility,period,expected_reports,reports_submitted,reports_on_time,indicator_value
+Pleebo Health Center,2026-01,1,1,0,58
+Pleebo Health Center,2026-02,1,1,1,46
+Pleebo Health Center,2026-03,1,1,1,49
+Pleebo Health Center,2026-04,1,1,1,57
+Pleebo Health Center,2026-05,1,1,1,49
+Pleebo Health Center,2026-06,1,1,1,52
+Pleebo Health Center,2026-07,1,1,1,530
+Dr Barcolleh Health Center,2026-01,1,1,1,29
+Dr Barcolleh Health Center,2026-02,1,1,1,34
+Dr Barcolleh Health Center,2026-03,1,1,1,36
+Dr Barcolleh Health Center,2026-04,1,1,1,33
+Dr Barcolleh Health Center,2026-05,1,1,1,33
+Dr Barcolleh Health Center,2026-06,1,1,1,28
+Dr Barcolleh Health Center,2026-07,1,1,1,30
+Dagweh Town Clinic,2026-01,1,1,1,15
+Dagweh Town Clinic,2026-02,1,0,0,0
+Dagweh Town Clinic,2026-03,1,1,1,17
+Dagweh Town Clinic,2026-04,1,1,1,14
+Dagweh Town Clinic,2026-05,1,1,1,15
+Dagweh Town Clinic,2026-06,1,1,1,18
+Dagweh Town Clinic,2026-07,1,1,0,16
+Ganta United Methodist Hospital,2026-01,1,0,0,0
+Ganta United Methodist Hospital,2026-02,1,0,0,0
+Ganta United Methodist Hospital,2026-03,1,0,0,0
+Ganta United Methodist Hospital,2026-04,1,1,1,42
+Ganta United Methodist Hospital,2026-05,1,1,1,43
+Ganta United Methodist Hospital,2026-06,1,0,0,0
+Ganta United Methodist Hospital,2026-07,1,0,0,0
+Tubmanburg Health Center,2026-01,1,1,1,42
+Tubmanburg Health Center,2026-02,1,1,1,46
+Tubmanburg Health Center,2026-03,1,1,1,48
+Tubmanburg Health Center,2026-04,1,0,0,0
+Tubmanburg Health Center,2026-05,1,0,0,0
+Tubmanburg Health Center,2026-06,1,0,0,0
+Tubmanburg Health Center,2026-07,1,1,1,51
+Voinjama Health Center,2026-01,1,0,0,0
+Voinjama Health Center,2026-02,1,1,1,23
+Voinjama Health Center,2026-03,1,1,1,24
+Voinjama Health Center,2026-04,1,1,0,23
+Voinjama Health Center,2026-05,1,1,1,19
+Voinjama Health Center,2026-06,1,1,1,18
+Voinjama Health Center,2026-07,1,1,0,24
+Redemption Hospital,2026-01,1,1,1,36
+Redemption Hospital,2026-02,1,1,1,34
+Redemption Hospital,2026-03,1,1,1,43
+Redemption Hospital,2026-04,1,1,1,35
+Redemption Hospital,2026-05,1,1,1,37
+Redemption Hospital,2026-06,1,1,1,41
+Redemption Hospital,2026-07,1,1,1,39
+Gbarnga Government Hospital,2026-01,1,1,1,19
+Gbarnga Government Hospital,2026-02,1,0,0,0
+Gbarnga Government Hospital,2026-03,1,1,1,16
+Gbarnga Government Hospital,2026-04,1,1,1,19
+Gbarnga Government Hospital,2026-05,1,1,0,18
+Gbarnga Government Hospital,2026-06,1,1,1,19
+Gbarnga Government Hospital,2026-07,1,0,0,0
+Beh Town Clinic,2026-01,1,1,1,48
+Beh Town Clinic,2026-02,1,1,1,51
+Beh Town Clinic,2026-03,1,1,0,51
+Beh Town Clinic,2026-04,1,1,1,51
+Beh Town Clinic,2026-05,1,1,1,48
+Beh Town Clinic,2026-06,1,1,1,50
+Beh Town Clinic,2026-07,1,1,1,47
+C.B. Dunbar Maternity Hospital,2026-01,1,1,0,33
+C.B. Dunbar Maternity Hospital,2026-02,1,1,0,33
+C.B. Dunbar Maternity Hospital,2026-03,1,1,1,31
+C.B. Dunbar Maternity Hospital,2026-04,1,1,1,28
+C.B. Dunbar Maternity Hospital,2026-05,1,1,1,33
+C.B. Dunbar Maternity Hospital,2026-06,1,1,1,33
+C.B. Dunbar Maternity Hospital,2026-07,1,1,1,27
+JFK Memorial Hospital,2026-01,1,1,1,56
+JFK Memorial Hospital,2026-02,1,1,0,56
+JFK Memorial Hospital,2026-03,1,1,1,55
+JFK Memorial Hospital,2026-04,1,0,0,0
+JFK Memorial Hospital,2026-05,1,1,1,56
+JFK Memorial Hospital,2026-06,1,1,1,55
+JFK Memorial Hospital,2026-07,1,1,1,53
+Harper Hospital,2026-01,1,1,1,50
+Harper Hospital,2026-02,1,1,1,63
+Harper Hospital,2026-03,1,1,1,49
+Harper Hospital,2026-04,1,1,1,49
+Harper Hospital,2026-05,1,1,1,52
+Harper Hospital,2026-06,1,1,1,52
+Harper Hospital,2026-07,1,1,1,58
+Zwedru Government Hospital,2026-01,1,0,0,0
+Zwedru Government Hospital,2026-02,1,1,1,36
+Zwedru Government Hospital,2026-03,1,1,1,34
+Zwedru Government Hospital,2026-04,1,1,1,41
+Zwedru Government Hospital,2026-05,1,1,1,34
+Zwedru Government Hospital,2026-06,1,1,1,35
+Zwedru Government Hospital,2026-07,1,1,1,32
+Votor Clinic,2026-01,1,0,0,0
+Votor Clinic,2026-02,1,1,1,51
+Votor Clinic,2026-03,1,1,1,49
+Votor Clinic,2026-04,1,0,0,0
+Votor Clinic,2026-05,1,1,1,49
+Votor Clinic,2026-06,1,1,0,45
+Votor Clinic,2026-07,1,1,1,54
+Kakata Clinic,2026-01,1,1,1,27
+Kakata Clinic,2026-02,1,1,1,32
+Kakata Clinic,2026-03,1,1,1,24
+Kakata Clinic,2026-04,1,1,1,25
+Kakata Clinic,2026-05,1,1,0,29
+Kakata Clinic,2026-06,1,1,0,27
+Kakata Clinic,2026-07,1,1,1,28
+Tappita Clinic,2026-01,1,1,1,67
+Tappita Clinic,2026-02,1,1,1,56
+Tappita Clinic,2026-03,1,1,1,64
+Tappita Clinic,2026-04,1,1,1,66
+Tappita Clinic,2026-05,1,1,1,63
+Tappita Clinic,2026-06,1,1,0,57
+Tappita Clinic,2026-07,1,1,1,56
+Fishtown Clinic,2026-01,1,1,1,19
+Fishtown Clinic,2026-02,1,1,1,17
+Fishtown Clinic,2026-03,1,1,1,16
+Fishtown Clinic,2026-04,1,0,0,0
+Fishtown Clinic,2026-05,1,1,1,19
+Fishtown Clinic,2026-06,1,1,1,18
+Fishtown Clinic,2026-07,1,1,1,19
+Buchanan Government Hospital,2026-01,1,1,1,16
+Buchanan Government Hospital,2026-02,1,1,1,14
+Buchanan Government Hospital,2026-03,1,1,0,16
+Buchanan Government Hospital,2026-04,1,1,1,13
+Buchanan Government Hospital,2026-05,1,1,1,18
+Buchanan Government Hospital,2026-06,1,1,1,18
+Buchanan Government Hospital,2026-07,1,1,1,16
+Bensonville Clinic,2026-01,1,1,1,59
+Bensonville Clinic,2026-02,1,1,1,63
+Bensonville Clinic,2026-03,1,1,1,49
+Bensonville Clinic,2026-04,1,1,1,61
+Bensonville Clinic,2026-05,1,1,1,54
+Bensonville Clinic,2026-06,1,1,1,61
+Bensonville Clinic,2026-07,1,1,0,56
+Sanniquellie Government Hospital,2026-01,1,1,1,25
+Sanniquellie Government Hospital,2026-02,1,1,1,30
+Sanniquellie Government Hospital,2026-03,1,1,1,28
+Sanniquellie Government Hospital,2026-04,1,1,1,32
+Sanniquellie Government Hospital,2026-05,1,1,1,28
+Sanniquellie Government Hospital,2026-06,1,1,1,28
+Sanniquellie Government Hospital,2026-07,1,1,1,26
