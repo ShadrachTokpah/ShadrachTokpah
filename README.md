@@ -1,92 +1,33 @@
-# Hi, I'm Shadrach Tokpah 👋
-Health Information Systems | Monitoring & Evaluation | DHIS2 | Technology Leadership — Monrovia, Liberia
+# Hi, I'm Shadrach B. Tokpah 👋
 
-Case studies from my work in health information systems, monitoring and evaluation, and technology leadership in Liberia. Program data is confidential, so these describe the problem, my approach and the results rather than sharing datasets.
+**Health Information Systems (DHIS2) Specialist · Data Analyst · Software Engineer**
+📍 Monrovia, Liberia
 
----
+I build and strengthen the data systems that public health programs run on. My work has focused on DHIS2 configuration, data quality, and turning program data into dashboards that decision-makers actually use, on USAID- and PEPFAR-funded projects in Liberia.
 
-## Improving DHIS2 data quality on a USAID-funded HIV program
-**Organisation:** Epic Liberia (FHI 360, USAID-funded), Lutheran Church · Monrovia · 2021–2022
-**Role:** Data Analyst, DHIS2 and MEL
-**Tools:** DHIS2 (Tracker, Maintenance app, Data Visualizer, Maps), Power BI, Tableau
+### What I've delivered
+- **80% fewer data entry anomalies** after building 100+ automated DHIS2 validation rules (EpiC Liberia, FHI 360)
+- **87% higher timely reporting compliance** after training 20+ Ministry of Health officials and community health workers
+- **80% better field reporting accuracy** through monitoring, data cleaning and validation checks (YWCA / MoH SEED Project)
 
-**The problem:** Reports coming from subnational sites had frequent data entry errors and late submissions. That weakened the data used for USAID and PEPFAR reporting and program decisions.
+### Featured projects
+- **[Liberia Health Facility Access — Coverage Gap Analysis](https://github.com/ShadrachTokpah/ShadrachTokpah/tree/main/liberia-health-access)** — geographic access analysis on 533 real LISGIS health facilities: finds where coverage is weakest and ranks candidate sites for new clinics. 14 passing unit tests; honest, documented limitations.
+- **[RHIS Reporting Dashboard](https://github.com/ShadrachTokpah/ShadrachTokpah/tree/main/rhis-reporting-dashboard)** — turns facility reporting data into a data-quality dashboard and a one-page donor PDF: completeness, timeliness, and statistical outlier flags. Connects to a live DHIS2 instance via its Analytics API. 20 passing unit tests.
+- **[DHIS2 API Data Pipeline](https://github.com/ShadrachTokpah/ShadrachTokpah/tree/main/dhis2-api-demo)** — a production-style DHIS2 client: retry/backoff, environment-variable credentials, and a data-quality module that flags duplicate and orphaned organisation units.
 
-**What I did:**
-- Built 100+ automated validation rules in DHIS2 to catch errors at the point of entry, and ran routine data audits across reporting sites.
-- Configured and maintained DHIS2 tracker programs, data elements, indicators and organisation units as donor requirements changed.
-- Created job aids and led hands-on DHIS2 training for 20+ Ministry of Health officials and community health workers.
-- Built DHIS2 dashboards and GIS maps, and linked DHIS2 data to Power BI and Tableau for leadership reporting.
-- Set up role-based access controls and wrote SOPs for rapid data restoration.
+### Tools I work with
+**Health information systems:** DHIS2 (Tracker and Aggregate), KoboToolbox, ODK, CommCare
+**Analytics:** Power BI (PL-300), Tableau, Excel (Power Query), Python (Pandas, NumPy, SciPy), R, SQL (PostgreSQL, MySQL)
+**Systems and security:** AWS, Azure, Linux and Windows Server, networking (CCNA), CompTIA Security+
 
-**Results:**
-- 80% reduction in data entry anomalies
-- 87% increase in timely reporting compliance
-- USAID and PEPFAR quarterly reports delivered on schedule
+### Currently learning
+- Disease surveillance systems (IDSR, eIDSR, LIMS interoperability)
+- Evaluation design and statistics for MEAL
+- GIS mapping with QGIS
 
----
+### Portfolio
+👉 See all [project case studies](https://github.com/ShadrachTokpah/ShadrachTokpah/blob/main/PORTFOLIO.md)
 
-## Designing a MEL database for a community health project
-**Organisation:** YWCA / Ministry of Health SEED Project · Monrovia · March–July 2019
-**Role:** Data Analyst
-**Tools:** Excel, Power BI, Tableau, DHIS2 data standards
+### Contact
+📧 stokpah506@gmail.com · 📞 +231 889 784 398
 
-**The problem:** The project needed a reliable way to track indicators across target communities and beneficiary groups, and field data had accuracy problems.
-
-**What I did:**
-- Designed and managed the project's core MEL database for tracking key indicators.
-- Ran routine field monitoring, data cleaning cycles and new validation checks.
-- Aligned project data with Ministry of Health standards so sub-national metrics could feed national systems such as DHIS2.
-- Built dashboards showing spatial and demographic trends for project directors and Ministry stakeholders.
-- Trained field officers and community volunteers, and created data collection toolkits.
-
-**Results:**
-- 80% improvement in field reporting accuracy
-- Shorter reporting delays
-- Statistical sections of quarterly and annual donor and government reports delivered
-
----
-
-## Moving core business systems to the cloud
-**Organisation:** Stewart Corporation / UPS Liberia · Monrovia · 2020–2021
-**Role:** Chief Technology Officer
-**Tools:** AWS, Azure, zero-trust security architecture
-
-**What I did:**
-- Set the company's technology strategy and budgeted roadmap.
-- Led migration of legacy core systems to a secure hybrid cloud on AWS and Azure.
-- Introduced zero-trust architecture and data governance protocols with the Cybersecurity and Risk Committee.
-- Worked with product and business development leaders to launch customer-facing digital applications.
-
-**Results:**
-- 5% improvement in transaction processing efficiency and system uptime
-
----
-
-## Liberia Health Facility Access — Coverage Gap Analysis
-A geographic access analysis built on the real, 533-facility LISGIS national health facility dataset. For every point in the country, it computes the straight-line distance to the nearest clinic, hospital, or health center (using a KD-tree over 30,000+ grid points, solved in under a second), then flags where coverage is weakest and ranks the best candidate sites for new facilities.
-
-**What makes it solid:**
-- Runs on real national facility data, not invented sample points
-- Excludes ocean/far-border grid points instead of wrongly scoring them as "underserved land"
-- 14 passing unit tests covering distance math, nearest-facility lookup, and the area mask
-- A hand-written, dependency-free shapefile reader (no geopandas available), built directly from the public ESRI shapefile spec
-- README documents real limitations plainly: straight-line vs. real travel distance, no population weighting yet, approximate land boundary
-
-[View the project →](./liberia-health-access)
-
-## DHIS2 API Data Pipeline
-A production-style client for pulling and validating organisation unit data from a DHIS2 instance via its Web API: retry logic with exponential backoff, environment-variable credentials (no hardcoded secrets), a reusable pager for any DHIS2 endpoint, and a data-quality module that flags duplicate IDs, orphaned units, and incomplete records. Verified with 6 passing unit tests that need no live network connection.
-
-[View the project →](./dhis2-api-demo)
-
----
-
-## Liberia Facility Map
-
-Interactive map of health facilities in Liberia, built from the LISGIS national facility dataset.
-
-[View the project →](./liberia-facility-map)
-
-## Contact
-📧 stokpah506@gmail.com · 📞 +231 889 784 398 · GitHub profile
