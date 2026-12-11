@@ -1,33 +1,29 @@
-# ShadrachBTokpah
-Hi, I'm Shadrach B. Tokpah 👋
+# DHIS2 Web API data pull and cleaning demo
 
-Health Information Systems (DHIS2) Specialist · Data Analyst · Software Engineer
-📍 Monrovia, Liberia
+A small Python project showing how I pull data out of DHIS2 through its Web API, clean it, and summarise it with pandas, rather than exporting reports by hand.
 
-I build and strengthen the data systems that public health programs run on. My work has focused on DHIS2 configuration, data quality, and turning program data into dashboards that decision-makers actually use, on USAID- and PEPFAR-funded projects in Liberia.
+## What this demonstrates
+- Authenticating to the DHIS2 API
+- Paging through organisation unit and data value results (DHIS2 caps each API response, so a real pull has to loop)
+- Cleaning messy fields (blank values, inconsistent names) with pandas
+- Producing a simple summary table a program manager could read
 
-What I've delivered
+## Why it matters
+At EpiC Liberia I built 100+ validation rules inside DHIS2 itself. This project shows the other half of that skill: pulling data *out* of DHIS2 for analysis that the built-in DHIS2 apps don't do, such as custom data quality checks or combining DHIS2 data with other sources.
 
-• 80% fewer data entry anomalies after building 100+ automated DHIS2 validation rules (EpiC Liberia, FHI 360)
-• 87% higher timely reporting compliance after training 20+ Ministry of Health officials and community health workers
-• 80% better field reporting accuracy through monitoring, data cleaning and validation checks (YWCA / MoH SEED Project)
+## How to run it
+This script is written against the public **DHIS2 Play demo server** (`https://play.dhis2.org/demo`), which anyone can use to practice, with the standard demo login `admin` / `district`. It needs internet access, so run it on your own computer:
 
-Tools I work with
+```bash
+pip install requests pandas
+python pull_org_units.py
+```
 
-Health information systems: DHIS2 (Tracker and Aggregate), KoboToolbox, ODK, CommCare
-Analytics: Power BI (PL-300), Tableau, Excel (Power Query), Python (Pandas, NumPy), R, SQL (PostgreSQL, MySQL)
-Systems and security: AWS, Azure, Linux and Windows Server, networking (CCNA), CompTIA Security+
+It will save a cleaned CSV of organisation units to `org_units_clean.csv` and print a summary of how many facilities are in each level (national, county, district, facility).
 
-Currently learning
+## Files
+- `pull_org_units.py` — pulls and cleans the data
+- `sample_output.csv` — example of what the cleaned output looks like, so this is reviewable without running the script
 
-• Disease surveillance systems (IDSR, eIDSR, LIMS interoperability)
-• Evaluation design and statistics for MEAL
-• GIS mapping with QGIS
-
-Portfolio
-
-👉 See my [project case studies](https://github.com/ShadrachTokpah/ShadrachTokpah/blob/main/PORTFOLIO.md)
-
-Contact
-
-📧 stokpah506@gmail.com · 📞 +231 889 784 398
+## Notes
+No real patient or program data is used anywhere in this project. The demo server is DHIS2's own public training instance, built for exactly this kind of practice.
